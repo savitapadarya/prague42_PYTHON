@@ -1,0 +1,24 @@
+ Create a script called help_your_professor.py.
+• The script should contain a method called average.
+• This method should take a dictionary as a parameter, where the keys are the students’ first names and the values their scores on an assignment. The methode
+should then calculate the class average for that assignment.
+• For example, the following script:
+# your method definition here
+class_3B = {
+"marine": 18,
+"jean": 15,
+"coline": 8,
+"luc": 9
+}
+class_3C = {
+"quentin": 17,
+"julie": 15,
+"marc": 8,
+"stephanie": 13
+}
+print(f"Average for class 3B: {average(class_3B)}.")
+print(f"Average for class 3C: {average(class_3C)}.")
+Will produce the following output:
+?> ./help_your_professor.py
+Average for class 3B: 12.5.
+Average for class 3C: 13.25.

@@ -1,0 +1,11 @@
+Create a program called free_range.py.
+• Ensure this program is executable.
+• This program should take 2 numbers as parameters.
+• The first number must be strictly smaller than the second one.
+• You must construct an array containing all the values between these two numbers.
+• You must display the array using the print function.
+• If the number of parameters is different from 2, the program displays ’none’ followed by a newline.
+?> ./free_range.py | cat -e
+none$
+?> ./free_range.py 10 14 | cat -e
+[10, 11, 12, 13, 14]

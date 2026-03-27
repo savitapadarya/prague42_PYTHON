@@ -1,0 +1,4 @@
+ Create a program called advanced_mult.py.
+• Ensure the program is executable.
+• The program should:
+◦ Display all multiplication tables from 0 to 10 in the following format:

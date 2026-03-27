@@ -1,0 +1,19 @@
+Create a program called parameters.py.
+• Ensure this program is executable.
+• The program should display the number of parameters passed to it, followed by a
+newline.
+?> ./parameters.py
+Number of parameters: 0.
+?> ./parameters.py "initiation"
+Number of parameters: 1.
+?> ./parameters.py "this" "is" "
+
+
+How to use sys.argv in Python
+Last Updated : 8 Dec, 2025
+In Python, sys.argv is used to handle command-line arguments passed to a script during execution. These arguments are stored in a list-like object, where the first element (sys.argv[0]) is the name of the script itself and the rest are arguments provided by the user.
+
+This feature is helpful when you want to make your Python script interactive with input provided at runtime from the command line.
+
+What is the sys Module?
+The sys module in Python provides access to some variables used or maintained by the interpreter. It includes tools to interact with the runtime environment and sys.argv is one such variable used to handle command-line arguments.

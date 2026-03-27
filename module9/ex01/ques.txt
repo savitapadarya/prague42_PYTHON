@@ -1,0 +1,21 @@
+Create a script called family_affairs.py.
+• This script should contain a method called find_the_redheads.
+• This method will take a dictionary as a parameter, where the keys are family
+members’ first names and the values are their hair colors.
+• The method should use the filter function to collect the first names of individuals
+with red hair into a new list, which it will return.
+• The result must be converted into a list before being returned by using the function
+list().
+• For example, the following script:
+# your method definition here
+dupont_family = {
+"florian": "red",
+"marie": "blond",
+"virginie": "brunette",
+"david": "red",
+"franck": "red"
+}
+print(find_the_redheads(dupont_family))
+Will produce the following output:
+?> ./family_affairs.py
+['florian', 'david', 'franck']

@@ -1,0 +1,11 @@
+Create a program called append_it.py.
+• Ensure this program is executable.
+• The program should display each parameter passed as an argument, one by one, by
+appending it with "ism".
+• If a parameter already ends with "ism", it should be skipped and not displayed.
+• If there are no parameters, the program should display "none" followed by a newline.
+?> ./append_it.py | cat -e
+none$
+?> ./append_it.py "parallel" "egoism" "human" | cat -e
+parallelism$
+humanism$

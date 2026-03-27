@@ -1,0 +1,5 @@
+Create a program called round_up.py.
+• Ensure this program is executable.
+• This program should:
+◦ Prompt the user to enter a number.
+◦ Display the number rounded up.

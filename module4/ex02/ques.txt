@@ -1,0 +1,7 @@
+Create a program called calculator.py.
+• Ensure this program is executable.
+• The program should:
+◦ Prompt the user to enter two numbers.
+◦ Store these numbers as numeric values in two variables.
+◦ Display the result of adding, subtracting, dividing, and multiplying these numbers.
+?> ./calculator

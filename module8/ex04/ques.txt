@@ -1,0 +1,19 @@
+Create a program calledmethods_everywhere.py that takes parameters.
+• Ensure this program is executable.
+• You need to create two different methods in this program:
+◦ The shrink method: Should take a string as a parameter and displays the
+first eight characters of that string.
+◦ The enlarge method: Should take a string as a parameter and appends ’Z’
+characters until the string has a total of eight characters. Then, it displays
+the resulting string.
+• For each argument passed to the program:
+◦ If the argument has more than eight characters, call the shrink method on it.
+◦ If the argument has less than eight characters, call the enlarge method on it.
+◦ If the argument has exactly eight characters, display it directly followed by a
+new line.
+?> ./methods_everywhere.py | cat -e
+none$
+?> ./methods_everywhere.py 'lol' 'physically' 'backpack' | cat -e
+lolZZZZZ$
+physical$
+backpack$

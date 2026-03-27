@@ -1,0 +1,13 @@
+Create a program called upcase_it.py (again!)
+• Ensure this program is executable.
+• Define a method in the program named upcase_it.
+• The upcase_it method should take a string as an argument and return the string
+in uppercase.
+• Test the method by calling it in your program. In the example below, we test it
+with "hello":
+?> cat upcase_it.py
+# Your method definition
+print(upcase_it("hello"))
+?> ./upcase_it.py
+HELLO
+?>

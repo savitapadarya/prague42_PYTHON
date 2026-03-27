@@ -1,0 +1,11 @@
+Create a program called hello_all.py.
+• Ensure this program is executable.
+• This program should:
+◦ Define a method called hello that print "Hello, everyone!".
+◦ Call this method to display the message. Refer to the example below, except
+that the method definition has been hidden.
+?> cat hello_all.py
+# Your method definition
+hello()
+?> ./hello_all.py
+Hello, everyone!

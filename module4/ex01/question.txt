@@ -1,0 +1,5 @@
+• Create a program called age.py.
+• Ensure this program is executable.
+• This program should:
+◦ Prompt the user to enter their age.
+◦ Display the user’s current age and their age in 10, 20, and 30 years

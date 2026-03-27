@@ -1,0 +1,10 @@
+Create a program called play_with_arrays.py.
+• Ensure this program is executable.
+• Define an array of numbers.
+• Iterate over this array, creating a new array by adding 2 to each value in the original
+array.
+• Your program should contain two arrays: the original array and the modified array.
+• Display both arrays on the screen.
+• For example, if the original array is [2, 8, 9, 48, 8, 22, -12, 2], the output
+should be:
+?> ./play_with

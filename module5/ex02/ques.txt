@@ -1,0 +1,4 @@
+Modify your previous program to process only the values greater than 5 in the
+original array.
+• For example, if your original array is [2, 8, 9, 48, 8, 22, -12, 2], the output
+should be:

@@ -1,0 +1,4 @@
+Create a program called aff_first_param.py.
+• Ensure this program is executable.
+• The program should display the first string parameter passed, followed by a newline.
+• If there are no parameters, display "none" followed by a newline.

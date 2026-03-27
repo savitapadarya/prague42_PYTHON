@@ -1,0 +1,19 @@
+Create a script called your_namebook.py.
+• This script should contain a method called array_of_names.
+• This method should take a dictionary that associates first names with last names
+as its parameter.
+• It should build an array containing the full names of the people, with the first letter
+of each name capitalized. The methode should then return this array. Refer to the
+example.
+• For example, the following script:
+# your method definition here
+persons = {
+"jean": "valjean",
+"grace": "hopper",
+"xavier": "niel",
+"fifi": "brindacier"
+}
+print(array_of_names(persons))
+Will produce the following output:
+?> ./your_namebook.py
+['Jean Valjean', 'Grace Hopper', 'Xavier Niel', 'Fifi Brindacier']

@@ -1,0 +1,15 @@
+Create a program called count_it.py.
+• Ensure this program is executable.
+• The program should:
+◦ Display "parameters:" followed by the total number of parameters passed as
+arguments.
+◦ For each parameter, display the parameter itself and its length, ending with a
+newline.
+◦ If no parameters are provided, display "none" followed by a newline.
+?> ./count_it.py | cat -e
+none$
+?> ./count_it.py "Game" "of" "Thrones" | cat -e
+parameters: 3$
+Game: 4$
+of: 2$
+Thrones: 7$

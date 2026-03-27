@@ -1,0 +1,13 @@
+Create a program called downcase_all.py.
+• Ensure this program is executable.
+• Define a method in this program called downcase_it.
+• The downcase_it method should take a string as an argument and return the string
+in lowercase.
+• Apply this method to each program’s parameters and display the return value for
+each.
+• If there are no parameters, display "none" followed by a line break.
+?> ./downcase_all.py
+none
+?> ./downcase_all.py "HELLO WORLD" "I understood Arrays well!"
+hello world
+i understood arrays well!

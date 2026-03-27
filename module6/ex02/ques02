@@ -1,0 +1,12 @@
+Create a program called downcase_it.py.
+• Ensure this program is executable.
+• The program takes a string as a parameter.
+• It should display the string in lowercase, followed by a newline.
+• If the number of parameters is different from 1, it should display "none" followed
+by a newline.
+?> ./downcase_it.py | cat -e
+none$
+?> ./downcase_it.py "FIREFLY" | cat -e
+firefly$
+?> ./downcase_it.py 'This exercise is quite easy!' | cat -e
+this exercise is quite easy!$

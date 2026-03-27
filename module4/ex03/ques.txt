@@ -1,0 +1,5 @@
+Create a program called float.py.
+• Ensure this program is executable.
+• This program should:
+◦ Prompt the user to enter a number.
+◦ Determine if the entered number is a decimal or not and display t
